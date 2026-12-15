@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donate | SMALL HELP Foundation</title>
+<meta name="description" content="Make a donation to help children with education, food and essentials.">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body data-page="donate" data-root="../">
+
+<div id="site-header"></div>
+
+<main>
+<section class="wrap" id="donate">
+  <div class="section-head">
+    <div>
+      <h1 class="page-title">Make a Difference Today</h1>
+      <p class="sub">Your contribution can help children build a brighter future.</p>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>💚 Donation Details</h3>
+
+    <form id="donationForm" novalidate>
+      <div class="form-grid">
+        <input type="text" id="donorName" name="name" placeholder="Your Full Name" autocomplete="name" aria-label="Your full name" required>
+        <input type="tel" id="donorPhone" name="phone" placeholder="Mobile Number" autocomplete="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" aria-label="Mobile number" required>
+        <input type="email" id="donorEmail" name="email" placeholder="Email Address" autocomplete="email" aria-label="Email address">
+        <input type="number" id="customAmount" name="amount" placeholder="Enter Donation Amount (₹)" min="1" aria-label="Donation amount in rupees" required>
+      </div>
+
+      <div class="amounts" role="group" aria-label="Quick amounts">
+        <button type="button" class="amount-chip" data-amount="100">₹100</button>
+        <button type="button" class="amount-chip" data-amount="500">₹500</button>
+        <button type="button" class="amount-chip" data-amount="1000">₹1000</button>
+        <button type="button" class="amount-chip" data-amount="2000">₹2000</button>
+      </div>
+
+      <button type="submit" class="btn">Continue to Donate</button>
+
+      <div class="toast" id="donationMessage" role="status" aria-live="polite">Donation form submitted.</div>
+
+      <p class="note">Payment will be processed only after a secure payment gateway is connected.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<div id="site-footer"></div>
+
+<script defer src="../assets/js/i18n.js"></script>
+<script defer src="../assets/js/components/toast.js"></script>
+<script defer src="../assets/js/components/layout.js"></script>
+<script defer src="../assets/js/navigation.js"></script>
+<script defer src="../assets/js/main.js"></script>
+<script defer src="../assets/js/pages/donate.js"></script>
+</body>
+</html>

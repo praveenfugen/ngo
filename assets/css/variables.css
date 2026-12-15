@@ -1,0 +1,35 @@
+/* Design tokens: change colours, fonts and sizing here. */
+:root {
+  /* Brand colours (unchanged from the original design) */
+  --navy: #12345a;
+  --blue: #1769aa;
+  --sky: #eaf5ff;
+  --green: #16834a;
+  --ink: #18283b;
+  --muted: #68788b;
+  --line: #e4ebf2;
+  --white: #fff;
+
+  /* Surfaces and supporting colours */
+  --bg: #f7faff;
+  --nav-link: #43556a;
+  --input-border: #d9e3ed;
+  --divider: #edf1f5;
+  --footer-bg: #102f50;
+  --footer-text: #d8e8f7;
+  --footer-muted: #b8cce0;
+  --success-bg: #eaf8ef;
+  --success-text: #126239;
+  --error-bg: #fdecea;
+  --error-text: #a12622;
+
+  /* Typography */
+  --font-body: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Sizing */
+  --container-width: 1120px;
+  --page-gutter: 22px;
+  --radius-sm: 10px;
+  --radius-md: 17px;
+  --radius-lg: 28px;
+}

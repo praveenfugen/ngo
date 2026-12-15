@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donor Login | SMALL HELP Foundation</title>
+<meta name="description" content="Donors can access their donation history and receipts.">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body data-page="login" data-root="../">
+
+<div id="site-header"></div>
+
+<main>
+<section class="wrap" id="login">
+  <div class="section-head">
+    <div>
+      <h1 class="page-title">Donor Login</h1>
+      <p class="sub">Donors can access their donation history and receipts.</p>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>🔐 Donor Account</h3>
+
+    <form id="loginForm" novalidate>
+      <input type="tel" id="loginPhone" name="phone" placeholder="Enter Registered Mobile Number" autocomplete="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" aria-label="Registered mobile number" required>
+
+      <div class="form-actions">
+        <button type="submit" class="btn">Send OTP</button>
+      </div>
+
+      <div class="toast" id="loginMessage" role="status" aria-live="polite">OTP authentication is not connected yet.</div>
+    </form>
+
+    <p class="note">Secure mobile OTP login will work after backend and authentication integration.</p>
+  </div>
+</section>
+</main>
+
+<div id="site-footer"></div>
+
+<script defer src="../assets/js/i18n.js"></script>
+<script defer src="../assets/js/components/toast.js"></script>
+<script defer src="../assets/js/components/layout.js"></script>
+<script defer src="../assets/js/navigation.js"></script>
+<script defer src="../assets/js/main.js"></script>
+<script defer src="../assets/js/pages/login.js"></script>
+</body>
+</html>
